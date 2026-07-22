@@ -1,0 +1,1 @@
+Customer IDs are missing for some transactions. Before excluding them, confirm whether these represent guest purchases or data quality issues.
