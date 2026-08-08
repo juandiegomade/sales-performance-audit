@@ -1,26 +1,26 @@
-# Sales Performance Audit
+# 📊 Sales Performance Audit
 
 ## Overview
 
-This project analyzes over one million ecommerce transactions to uncover sales trends, customer behavior, product performance, and actionable business insights.
+This project simulates a real freelance analytics engagement for an ecommerce retailer.
 
-The goal is to simulate a real-world freelance analytics engagement from data discovery through dashboard development and executive recommendations.
+Using over one million transaction records from the Online Retail II dataset, I analyze sales performance, customer behavior, product trends, and business opportunities using Python, SQL, and Power BI.
 
 ---
 
 ## Business Problem
 
-A retail company wants to answer questions such as:
+The client wants to answer questions such as:
 
 - Which products generate the most revenue?
 - Who are the highest-value customers?
-- What seasonal sales trends exist?
-- Which countries generate the most sales?
-- What opportunities exist to increase revenue?
+- What seasonal trends exist?
+- Which countries contribute the most sales?
+- How can revenue be increased?
 
 ---
 
-## Tools
+## Tech Stack
 
 - Python
 - Pandas
@@ -31,7 +31,18 @@ A retail company wants to answer questions such as:
 
 ---
 
-## Project Structure
+## Project Workflow
+
+- Data Discovery
+- Data Cleaning
+- Exploratory Data Analysis
+- SQL Analysis
+- Dashboard Development
+- Executive Business Report
+
+---
+
+## Repository Structure
 
 ```
 sales-performance-audit/
@@ -39,10 +50,9 @@ sales-performance-audit/
 ├── data/
 ├── notebooks/
 ├── reports/
+├── scripts/
 ├── sql/
 ├── dashboard/
-├── images/
-├── scripts/
 └── README.md
 ```
 
@@ -51,18 +61,18 @@ sales-performance-audit/
 ## Current Progress
 
 - ✅ Environment setup
-- ✅ Git repository initialized
-- ✅ Data discovery started
+- ✅ Data discovery
 - 🔄 Data cleaning
 - ⏳ SQL analysis
-- ⏳ Power BI dashboard
-- ⏳ Executive report
+- ⏳ Dashboard
+- ⏳ Executive recommendations
 
 ---
 
 ## Dataset
 
-Online Retail II Dataset (UCI Machine Learning Repository)
+Online Retail II Dataset
+(UCI Machine Learning Repository)
 
 ---
 
